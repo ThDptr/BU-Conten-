@@ -1,0 +1,41 @@
+# Dependencies & build caches
+studio/node_modules/
+studio/out/
+studio/.remotion-tmp/
+.remotion-tmp/
+node_modules/
+dist/
+build/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large rendered / generated media (bagikan via Google Drive / GitHub Release)
+*.mp4
+*.mov
+*.mkv
+episodes/*/audio/mix.wav
+episodes/*/audio/stem_*.wav
+episodes/*/audio/_cache/
+episodes/*/voice/raw_*.wav
+episodes/*/voice/Generated Audio*.wav
+# Simpan voice.wav Episode 1? Uncomment baris di bawah jika nanti ingin semua voice.wav di-ignore:
+# episodes/*/voice/voice.wav
+
+# Backup & local editor / OS files
+backup/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.*
+
+# Safety: jangan pernah track folder clone lama di root jika masih ada sisa
+/claude-animated-shorts/
